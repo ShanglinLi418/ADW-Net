@@ -107,6 +107,15 @@ To verify the effectiveness of each proposed component, we conduct ablation stud
 | ✓ | ✓ |  | 56.65% | 52.14% | 52.98% | 54.30% |
 | ✓ | ✓ | ✓ | **66.38%** | **52.46%** | **54.85%** | **58.60%** |
 
+## Qualitative comparison Result
+<p align="center">
+  <img src="img/result.png" width="1024" title="details">
+</p>
+
+## Feature visualization
+<p align="center">
+  <img src="img/Feature visualization.png" width="1024" title="details">
+</p>
 
 ## Train & Validate
 
