@@ -341,6 +341,7 @@ class LWFEM(nn.Module):
         self.ll_conv = DWConvBlock(dim, [(3,3,1), (5,5,1), (7,7,1), (9,9,1)])
         self.lh_conv = DWConvBlock(dim, [(3,1,1), (5,1,1), (7,1,1), (7,7,1)])
         self.hl_conv = DWConvBlock(dim, [(1,3,1), (1,5,1), (1,7,1), (7,7,1)])
+        self.hh_conv = DWConvBlock(dim, [(3,1,1), (1,3,1), (3,3,1), (3,3,2)])
         self.act = nn.GELU()
 
     def forward(self, x):
