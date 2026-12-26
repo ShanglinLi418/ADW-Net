@@ -2,6 +2,10 @@
 
 Sin-Ye Jhong, Shang-Lin Li, Yi-Hung Liu, Hsin-Chun Lin, Yih-Wen Tarng, Kai-Lung Hua, and Yung-Yao Chen
 
+> **ADW-Net has been accepted for publication in IEEE Transactions on Instrumentation and Measurement (TIM).**
+>
+> **DOI** [10.1109/TIM.2026.3767325](https://doi.org/10.1109/TIM.2026.3767325)
+
 [Architecture](#architecture) · [Training](#training) · [Results](#results) · [Ablations](#ablations) · [Visual analysis](#visual-analysis)
 
 ADW-Net localizes fractures in X-rays. A spatial branch captures anatomical context while a parallel wavelet branch preserves fine, directional details that can be lost during downsampling. The two branches combine features at three scales before detection.
