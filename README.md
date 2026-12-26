@@ -5,6 +5,8 @@ Sin-Ye Jhong, Shang-Lin Li, Yi-Hung Liu, Hsin-Chun Lin, Yih-Wen Tarng, Kai-Lung 
 > **ADW-Net has been accepted for publication in IEEE Transactions on Instrumentation and Measurement (TIM).**
 >
 > **DOI** [10.1109/TIM.2026.3767325](https://doi.org/10.1109/TIM.2026.3767325)
+>
+> **Dataset release** — The Chest-FracX dataset will be released at a later date.
 
 [Architecture](#architecture) · [Training](#training) · [Results](#results) · [Ablations](#ablations) · [Visual analysis](#visual-analysis)
 
@@ -56,7 +58,7 @@ The per-dataset experiments used 1024 × 1024 inputs, 200 epochs, a batch size o
 
 ## Results
 
-The authors trained a separate model from scratch on each dataset using the same architecture and a 60/20/20 train/validation/test split. Chest-FracX is a private dataset with an image-level split. FracAtlas and GRAZPEDWRI-DX are public.
+The authors trained a separate model from scratch on each dataset using the same architecture and a 60/20/20 train/validation/test split. Chest-FracX uses an image-level split and is currently private pending release. FracAtlas and GRAZPEDWRI-DX are public.
 
 | Dataset | YOLOv11 AP50 | ADW-Net AP50 | Gain (percentage points) | ADW-Net F1 |
 |---|---:|---:|---:|---:|
